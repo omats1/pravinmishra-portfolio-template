@@ -598,8 +598,7 @@
 
       </div>
 
-          <P>Pravin Mishra Portfolio v1.0 — Deployed on 05/02/2026 — By MATHIAS OLAH OBINWA</P>
-
+        <p>Pravin Mishra Portfolio v1.0 — Deployed on <span id="deployDate"></span> — By MATHIAS OLAH OBINWA</p>
       <!-- Bottom -->
       <div class="footer-bottom">
         <p>© <span id="year"></span> Pravin Mishra. All rights reserved.</p>
@@ -610,7 +609,23 @@
 
     </div>
   </footer>
+     <script>
+    // Target the span by its ID
+    const dateDisplay = document.getElementById('deployDate');
+    
+    // Create a new Date object for "today"
+    const now = new Date();
+    
+    // Format options for: 05 Feb 2026
+    const dateOptions = { 
+        day: '2-digit', 
+        month: 'short', 
+        year: 'numeric' 
+    };
 
+    // Inject the formatted date into the HTML
+    dateDisplay.textContent = now.toLocaleDateString('en-GB', dateOptions);
+</script>
 </body>
 
 </html>
