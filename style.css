@@ -1143,3 +1143,22 @@ section {
     text-align: center;
   }
 }
+.footer {
+    background-color: #1a1a1a; /* Dark background */
+    color: #e0e0e0;           /* High-contrast light gray text */
+    padding: 40px 20px;       /* Top/Bottom and Left/Right spacing */
+    font-size: 0.9rem;        /* Slightly smaller but readable */
+    text-align: center;
+    line-height: 1.6;         /* Better spacing between lines */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;           /* Centers the content */
+}
+
+/* Ensure the dynamic date span stands out slightly */
+#deployDate {
+    font-weight: 600;
+    color: #ffffff;
+}
